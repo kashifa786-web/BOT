@@ -1,0 +1,23 @@
+1. Secrets and API Keys (CRITICAL)
+
+.env
+.streamlit/secrets.toml
+
+2. Virtual Environments
+
+venv/
+.venv/
+env/
+
+3. Python Cache & System Files
+
+pycache/
+*.pyc
+.DS_Store
+
+4. Vector Database & Uploaded Files
+
+faiss_index/
+faiss_pdf_index/
+*.csv
+*.pdf
